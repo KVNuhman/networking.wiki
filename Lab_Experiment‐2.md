@@ -26,7 +26,6 @@
        hostnames
        ![image](https://github.com/KVNuhman/networking/assets/46161259/980e310c-ccef-4d30-95b6-8b075e0626a4)
        1) It took the machine 13 hops to reach google.
-
        2) When done a second time, we can observe that the results vary slightly as the route or network condition may change between the two executions
           ![image](https://github.com/KVNuhman/networking/assets/46161259/b74f491c-dfca-4a9f-a779-f6a7df3f26cc)
 
