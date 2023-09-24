@@ -54,6 +54,7 @@
         ![image](https://github.com/KVNuhman/networking/assets/46161259/9347aa12-0c6c-4a04-95a8-88d27f537b56)
 
 5. ARP- It is a command that displays arp cache.
+
     a) 
        ![image](https://github.com/KVNuhman/networking/assets/46161259/3b9ecabb-bed4-481b-861c-3dfdd66fd499)
        ![image](https://github.com/KVNuhman/networking/assets/46161259/9eb2e1c7-c181-42bf-b4e6-dfc1ddaa5912)
@@ -76,9 +77,7 @@
     a)
 
 7.
-   1)
-
-     a)
+   1.a)
         ![image](https://github.com/KVNuhman/networking/assets/46161259/fb9fe936-2b2c-4e8d-b977-b0ba13cf05cc)
 
      b)
@@ -87,9 +86,7 @@
      c)
         ![image](https://github.com/KVNuhman/networking/assets/46161259/f20a3ca7-2019-4ef3-8590-6eb1582de5c0)
 
-   2)
-
-     a) 1.jpg
+   2. a) 1.jpg
 
      b) 
         ![image](https://github.com/KVNuhman/networking/assets/46161259/fe2f2291-0904-4563-bc9d-39687e081e69)
@@ -97,16 +94,14 @@
      c)
         ![image](https://github.com/KVNuhman/networking/assets/46161259/9ce60132-6811-4f22-9c82-a0a8a5f273fc)
 
-   3) 
-
-     a) LIMBO
+   3. a) LIMBO
         
         ![image](https://github.com/KVNuhman/networking/assets/46161259/803d67d9-4060-45c7-81d8-330149abb0ee)
 
      b) 
         ![image](https://github.com/KVNuhman/networking/assets/46161259/4a02a65e-ebbd-4809-8a33-415c3f84e2b4)
    
-    4)
+    4.
          ![image](https://github.com/KVNuhman/networking/assets/46161259/aa36dec3-2a6c-4d0d-afc4-570c9c646c91)
 
       a)
