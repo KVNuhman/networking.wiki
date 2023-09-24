@@ -1,4 +1,4 @@
-## 1. PING - It is a computer network utility used to test the reachability of a host (typically a computer or a server) on an Internet Protocol (IP) 
+1. PING - It is a computer network utility used to test the reachability of a host (typically a computer or a server) on an Internet Protocol (IP) 
    network. It also measures the round-trip time it takes for a data packet to travel from your computer to the target host and back.
 
     a) 
@@ -14,7 +14,7 @@
         own computer. 
        ![image](https://github.com/KVNuhman/networking/assets/46161259/4dcdf266-7155-497e-aff1-5cc178c3b0cc)
 
-## 2. Traceroute is a network diagnostic tool used to trace the route that packets of data take from your computer to a destination host. It helps you 
+2. Traceroute is a network diagnostic tool used to trace the route that packets of data take from your computer to a destination host. It helps you 
    identify the intermediate network devices that the data packets pass through on their journey and measures the time it takes 
    for the packets to reach each of these devices.
 
@@ -53,13 +53,12 @@
     c)
         ![image](https://github.com/KVNuhman/networking/assets/46161259/9347aa12-0c6c-4a04-95a8-88d27f537b56)
 
-5. ARP- It is a command that displays arp cache.
+5. ARP- It is a command that displays ARP cache.
 
     a) 
        ![image](https://github.com/KVNuhman/networking/assets/46161259/3b9ecabb-bed4-481b-861c-3dfdd66fd499)
        ![image](https://github.com/KVNuhman/networking/assets/46161259/9eb2e1c7-c181-42bf-b4e6-dfc1ddaa5912)
 
-       
 
     b) 
        ![image](https://github.com/KVNuhman/networking/assets/46161259/8516b521-13e6-4d40-b14a-48c219dc1ee5)
@@ -94,15 +93,14 @@
      c)
         ![image](https://github.com/KVNuhman/networking/assets/46161259/9ce60132-6811-4f22-9c82-a0a8a5f273fc)
 
-   3.# ## a) LIMBO
+   3.a) LIMBO
         
         ![image](https://github.com/KVNuhman/networking/assets/46161259/803d67d9-4060-45c7-81d8-330149abb0ee)
 
      b) 
         ![image](https://github.com/KVNuhman/networking/assets/46161259/4a02a65e-ebbd-4809-8a33-415c3f84e2b4)
    
-    4.
-         ![image](https://github.com/KVNuhman/networking/assets/46161259/aa36dec3-2a6c-4d0d-afc4-570c9c646c91)
+    4.![image](https://github.com/KVNuhman/networking/assets/46161259/aa36dec3-2a6c-4d0d-afc4-570c9c646c91)
 
       a)
          ![image](https://github.com/KVNuhman/networking/assets/46161259/df21c0db-805a-4c2e-b747-27fe7b514d98)
