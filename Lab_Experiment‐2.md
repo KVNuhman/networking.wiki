@@ -28,6 +28,10 @@
 
        1) It took the machine 13 hops to reach google.
 
+       2) 
+          ![image](https://github.com/KVNuhman/networking/assets/46161259/fcbcf75a-ce97-4cdd-80e5-5e7831dc5245)
+
+
 
 
 
