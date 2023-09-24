@@ -29,6 +29,86 @@
        2) When done a second time, we can observe that the results vary slightly as the route or network condition may change between the two executions
           ![image](https://github.com/KVNuhman/networking/assets/46161259/b74f491c-dfca-4a9f-a779-f6a7df3f26cc)
 
+3. Netstat is a command-line tool that displays active network connections, routing tables, and other network interface information.
+    
+    a)
+       ![image](https://github.com/KVNuhman/networking/assets/46161259/5f09eb53-49e4-4b92-aa95-f798589091f0)
+
+    b) 
+       ![image](https://github.com/KVNuhman/networking/assets/46161259/57ffbbbe-b197-4866-b6be-6c7d407e1dc8)
+       
+       ![image](https://github.com/KVNuhman/networking/assets/46161259/6d51c226-e5a9-448a-bec9-735caf77a37c)
+
+
+
+4. NSLOOKUP - It is a command-line tool and network utility used to query DNS (Domain Name System) servers to obtain information about domain names, IP 
+   addresses, and other DNS-related records.
+
+    a)
+        ![image](https://github.com/KVNuhman/networking/assets/46161259/f4f96b21-9321-4c02-a318-c6d4574a9a25)
+
+    b)  
+        ![image](https://github.com/KVNuhman/networking/assets/46161259/4c0323a2-fb83-4c23-ab5e-f7c6f72f180d)
+
+    c)
+        ![image](https://github.com/KVNuhman/networking/assets/46161259/9347aa12-0c6c-4a04-95a8-88d27f537b56)
+
+5. ARP- It is a command that displays arp cache.
+    a) 
+       ![image](https://github.com/KVNuhman/networking/assets/46161259/3b9ecabb-bed4-481b-861c-3dfdd66fd499)
+
+       ![image](https://github.com/KVNuhman/networking/assets/46161259/9eb2e1c7-c181-42bf-b4e6-dfc1ddaa5912)
+
+       
+
+    b)
+ 
+6. TCPDUMP - It allows you to capture and analyze network traffic in real-time, making it a valuable tool for network troubleshooting, security analysis, 
+   and monitoring.
+
+    a)
+
+7.
+   1)
+     a)
+        ![image](https://github.com/KVNuhman/networking/assets/46161259/fb9fe936-2b2c-4e8d-b977-b0ba13cf05cc)
+
+     b)
+        ![image](https://github.com/KVNuhman/networking/assets/46161259/35e26051-ac5a-4ecf-8c8d-b055c8b10750)
+     
+     c)
+        ![image](https://github.com/KVNuhman/networking/assets/46161259/f20a3ca7-2019-4ef3-8590-6eb1582de5c0)
+
+   2)
+     a) 1.jpg
+
+     b) 
+        ![image](https://github.com/KVNuhman/networking/assets/46161259/fe2f2291-0904-4563-bc9d-39687e081e69)
+
+     c)
+        ![image](https://github.com/KVNuhman/networking/assets/46161259/9ce60132-6811-4f22-9c82-a0a8a5f273fc)
+
+   3) 
+     a) LIMBO
+        
+        ![image](https://github.com/KVNuhman/networking/assets/46161259/803d67d9-4060-45c7-81d8-330149abb0ee)
+
+     b) 
+        ![image](https://github.com/KVNuhman/networking/assets/46161259/4a02a65e-ebbd-4809-8a33-415c3f84e2b4)
+   
+    4)
+         ![image](https://github.com/KVNuhman/networking/assets/46161259/aa36dec3-2a6c-4d0d-afc4-570c9c646c91)
+
+      a)
+         ![image](https://github.com/KVNuhman/networking/assets/46161259/df21c0db-805a-4c2e-b747-27fe7b514d98)
+
+
+      b)
+      c)
+         
+
+
+
 
 
 
