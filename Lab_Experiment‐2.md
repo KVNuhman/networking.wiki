@@ -1,4 +1,4 @@
-1. PING - It is a computer network utility used to test the reachability of a host (typically a computer or a server) on an Internet Protocol (IP) 
+## 1. PING - It is a computer network utility used to test the reachability of a host (typically a computer or a server) on an Internet Protocol (IP) 
    network. It also measures the round-trip time it takes for a data packet to travel from your computer to the target host and back.
 
     a) 
@@ -14,7 +14,7 @@
         own computer. 
        ![image](https://github.com/KVNuhman/networking/assets/46161259/4dcdf266-7155-497e-aff1-5cc178c3b0cc)
 
-2. Traceroute is a network diagnostic tool used to trace the route that packets of data take from your computer to a destination host. It helps you 
+## 2. Traceroute is a network diagnostic tool used to trace the route that packets of data take from your computer to a destination host. It helps you 
    identify the intermediate network devices that the data packets pass through on their journey and measures the time it takes 
    for the packets to reach each of these devices.
 
@@ -86,7 +86,7 @@
      c)
         ![image](https://github.com/KVNuhman/networking/assets/46161259/f20a3ca7-2019-4ef3-8590-6eb1582de5c0)
 
-   2. a) 1.jpg
+   2.a) 1.jpg
 
      b) 
         ![image](https://github.com/KVNuhman/networking/assets/46161259/fe2f2291-0904-4563-bc9d-39687e081e69)
@@ -94,7 +94,7 @@
      c)
         ![image](https://github.com/KVNuhman/networking/assets/46161259/9ce60132-6811-4f22-9c82-a0a8a5f273fc)
 
-   3. a) LIMBO
+   3.# ## a) LIMBO
         
         ![image](https://github.com/KVNuhman/networking/assets/46161259/803d67d9-4060-45c7-81d8-330149abb0ee)
 
