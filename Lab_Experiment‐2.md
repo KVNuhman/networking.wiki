@@ -56,7 +56,6 @@
 5. ARP- It is a command that displays arp cache.
     a) 
        ![image](https://github.com/KVNuhman/networking/assets/46161259/3b9ecabb-bed4-481b-861c-3dfdd66fd499)
-
        ![image](https://github.com/KVNuhman/networking/assets/46161259/9eb2e1c7-c181-42bf-b4e6-dfc1ddaa5912)
 
        
@@ -78,6 +77,7 @@
 
 7.
    1)
+
      a)
         ![image](https://github.com/KVNuhman/networking/assets/46161259/fb9fe936-2b2c-4e8d-b977-b0ba13cf05cc)
 
@@ -88,6 +88,7 @@
         ![image](https://github.com/KVNuhman/networking/assets/46161259/f20a3ca7-2019-4ef3-8590-6eb1582de5c0)
 
    2)
+
      a) 1.jpg
 
      b) 
@@ -97,6 +98,7 @@
         ![image](https://github.com/KVNuhman/networking/assets/46161259/9ce60132-6811-4f22-9c82-a0a8a5f273fc)
 
    3) 
+
      a) LIMBO
         
         ![image](https://github.com/KVNuhman/networking/assets/46161259/803d67d9-4060-45c7-81d8-330149abb0ee)
