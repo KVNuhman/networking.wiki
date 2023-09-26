@@ -73,7 +73,13 @@
 6. TCPDUMP - It allows you to capture and analyze network traffic in real-time, making it a valuable tool for network troubleshooting, security analysis, 
    and monitoring.
 
-    a)
+    a) 
+        ![tcpdump](https://github.com/KVNuhman/networking/assets/46161259/e3fa0f79-b63c-41b1-a902-3d19cbc43b64)
+    
+    b)  
+         ![tcpdump2](https://github.com/KVNuhman/networking/assets/46161259/19d67e32-1a92-4d6e-8d6b-4b8787315927)
+
+
 
 7.
    1.a)
@@ -109,7 +115,9 @@
       b) 
          ![image](https://github.com/KVNuhman/networking/assets/46161259/f8238329-a47a-43a1-8a40-ed125a737e66)
 
-      c)
+      c) 
+          ![flowchart](https://github.com/KVNuhman/networking/assets/46161259/798e3626-3ca3-4b83-b2ba-cc3c6b17f822)
+
          
 
 
