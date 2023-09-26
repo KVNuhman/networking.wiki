@@ -66,7 +66,9 @@
     c)  
        ![image](https://github.com/KVNuhman/networking/assets/46161259/7beaca84-3431-4ff9-b312-bb4c9efd6591)
 
-    d)
+    d) 
+        ![5d](https://github.com/KVNuhman/networking/assets/46161259/ba67d965-d089-41ed-8b42-2e0c8e10f36f)
+
 
 
  
@@ -100,7 +102,6 @@
         ![image](https://github.com/KVNuhman/networking/assets/46161259/9ce60132-6811-4f22-9c82-a0a8a5f273fc)
 
    3.a) LIMBO
-        
         ![image](https://github.com/KVNuhman/networking/assets/46161259/803d67d9-4060-45c7-81d8-330149abb0ee)
 
      b) 
