@@ -14,7 +14,7 @@
 ![image](https://github.com/KVNuhman/networking/assets/46161259/c1ff9afc-bbd8-4848-8955-f6c1b8bcb14c)
 
 
-### 2.Use ACL to Block the traffic from one whole network (A) to an individual host (B1) in the other network(B). Except for the individual host(B1), other hosts (B2) from that network(B) should receive the traffic from the same source network(A).
+### 2.Blocking connection from particular devices
 
 PC0 is blocked from accessing PC1 and Laptop1 that is connected to the router 1.
 
@@ -24,13 +24,13 @@ In the below image, PC0 has failed sending message to connected to router 1 but 
 
 ![image](https://github.com/KVNuhman/networking/assets/46161259/16a046ac-1401-47c4-aca1-877d00bf00f5)
 
-### 3. Configure telnet connection on any one of the routers. After this configuration, all systems should be able to take telnet of that router.
+### 3. Configuring telnet
 
 Telnet access is enabled for router 2 and is being accessed by Laptop 1
 
 ![image](https://github.com/KVNuhman/networking/assets/46161259/a1d87067-a590-4d82-8873-f4c14ef4433b)
 
-### 4. Create an ACL rule to block any one network from accessing only the telnet protocol of that router. But all other devices from other networks should be able to take telnet after this rule. 
+### 4. Blocking telnet access 
 
 Telnet access is restricted for devices in network 192.168.1.0
 
