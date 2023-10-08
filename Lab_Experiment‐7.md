@@ -14,7 +14,7 @@
 ![image](https://github.com/KVNuhman/networking/assets/46161259/c1ff9afc-bbd8-4848-8955-f6c1b8bcb14c)
 
 
-### 2.Blocking connection from particular devices
+### 2. Blocking connection from particular devices
 
 PC0 is blocked from accessing PC1 and Laptop1 that is connected to the router 1.
 
