@@ -32,6 +32,10 @@ Telnet access is enabled for router 2 and is being accessed by Laptop 1
 
 ### 4. Create an ACL rule to block any one network from accessing only the telnet protocol of that router. But all other devices from other networks should be able to take telnet after this rule. 
 
+Telnet access is restricted for devices in network 192.168.1.0
+
+![image](https://github.com/KVNuhman/networking/assets/46161259/5eb5c26b-eed6-4a7b-bd39-2004e4af4ee7)
+
 
 
 
