@@ -62,18 +62,24 @@
 
 12- How many HTTP GET request messages did your browser send? Which packet number in the trace contains the GET message for the Bill or Rights?
 
-    No. of HTTP GET requests- 1 Packet No.1499 contains GET message for Bill.
+    No. of HTTP GET requests- 1 Packet No. 30 contains GET message for Bill.
+
+
 
 13- Which packet number in the trace contains the status code and phrase associated with the response to the HTTP GET request?
 
-    Packet no.1613 contains status code (200) and phrase (ok) associated with the response to the HTTP GET request.
+    Packet no.40 contains status code (200) and phrase (ok) associated with the response to the HTTP GET request.
+
+
 
 14- What is the status code and phrase in the response?
 
     Status Code- 200
     Phrase- OK
 
+
 15- How many data-containing TCP segments were needed to carry the single HTTP response and the text of the Bill of Rights?
+
 
 
 16- What is the server’s response (status code and phrase) in response to the initial HTTP GET message from your browser?
