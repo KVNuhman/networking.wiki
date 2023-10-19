@@ -10,7 +10,7 @@
 
 3- What is the IP address of your computer? Of the gaia.cs.umass.edu server?
 
-   MY IP- 10.11.137.109 Destination IP (gaia.cs.umass.edu)- 128.119.245.12
+   SOURCE IP- 10.11.137.109 Destination IP (gaia.cs.umass.edu)- 128.119.245.12
 ![image](https://github.com/KVNuhman/networking/assets/46161259/6b128012-2802-4c16-93e1-c53431f00b04)
 
 4- What is the status code returned from the server to your browser?
@@ -62,25 +62,23 @@
 
 12- How many HTTP GET request messages did your browser send? Which packet number in the trace contains the GET message for the Bill or Rights?
 
-    No. of HTTP GET requests- 1 Packet No. 30 contains GET message for Bill.
-
-
+    No. of HTTP GET requests- 3 Packet No. 172 contains GET message for Bill.
+![image](https://github.com/KVNuhman/networking/assets/46161259/7c5bd7d8-1d79-42dd-9bf6-662e91f69005)
 
 13- Which packet number in the trace contains the status code and phrase associated with the response to the HTTP GET request?
 
-    Packet no.40 contains status code (200) and phrase (ok) associated with the response to the HTTP GET request.
-
-
+    Packet no.182 contains status code (200) and phrase (ok) associated with the response to the HTTP GET request.
+![image](https://github.com/KVNuhman/networking/assets/46161259/15b7f07c-f90f-47f7-b4b0-d2fabb4bccab)
 
 14- What is the status code and phrase in the response?
 
     Status Code- 200
     Phrase- OK
-
+![image](https://github.com/KVNuhman/networking/assets/46161259/68154f30-e025-4026-8025-0fc170e7b3aa)
 
 15- How many data-containing TCP segments were needed to carry the single HTTP response and the text of the Bill of Rights?
 
-
+![image](https://github.com/KVNuhman/networking/assets/46161259/5873ca74-d921-4773-b3ca-6c89be2f16f3)
 
 16- What is the server’s response (status code and phrase) in response to the initial HTTP GET message from your browser?
 
