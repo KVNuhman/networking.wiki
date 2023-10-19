@@ -44,23 +44,51 @@
    Yes, the server returned all the contents, since the content is visible in the Line-Based text data.
 ![image](https://github.com/KVNuhman/networking/assets/46161259/a83ec330-755e-45c9-b9e3-ead8b67ac0d7)
 
-10- Now inspect the contents of the second HTTP GET request from your browser to the server. Do you see an “IF-MODIFIED-SINCE:” line in the HTTP GET? What information follows the “IF-MODIFIED-SINCE:” header?
+10- Now inspect the contents of the second HTTP GET request from your browser to the server. Do you see an “IF-MODIFIED-SINCE:” line in the HTTP GET? 
+    What information follows the “IF-MODIFIED-SINCE:” header?
 
-Yes, the information is "19 Oct 2023 05:59:02 GMT\r\n"
+    Yes, the information is "19 Oct 2023 05:59:02 GMT\r\n"
 
 ![image](https://github.com/KVNuhman/networking/assets/46161259/c036830c-9738-4b66-bedd-b6d35e0a9c6a)
 
-11- What is the HTTP status code and phrase returned from the server in response to this second HTTP GET? Did the server explicitly return the file’s contents? Explain.
+11- What is the HTTP status code and phrase returned from the server in response to this second HTTP GET? Did the server explicitly return the file’s 
+    contents? Explain.
 
-Status Code- 304
-Response Phrase- Not Modified
-The server didn't return any file's contents since the browser loaded it from cache.
+    Status Code- 304
+    Response Phrase- Not Modified
+    The server didn't return any file's contents since the browser loaded it from cache.
 
 ![image](https://github.com/KVNuhman/networking/assets/46161259/b67891dd-aed7-4244-8c19-efae5423e6b5)
 
 12- How many HTTP GET request messages did your browser send? Which packet number in the trace contains the GET message for the Bill or Rights?
 
-No. of HTTP GET requests- 1 Packet No.1499 contains GET message for Bill.
+    No. of HTTP GET requests- 1 Packet No.1499 contains GET message for Bill.
+
+13- Which packet number in the trace contains the status code and phrase associated with the response to the HTTP GET request?
+
+    Packet no.1613 contains status code (200) and phrase (ok) associated with the response to the HTTP GET request.
+
+14- What is the status code and phrase in the response?
+
+    Status Code- 200
+    Phrase- OK
+
+15- How many data-containing TCP segments were needed to carry the single HTTP response and the text of the Bill of Rights?
+
+
+16- What is the server’s response (status code and phrase) in response to the initial HTTP GET message from your browser?
+
+    Status Code- 401
+    Phrase- Unauthorized
+
+![image](https://github.com/KVNuhman/networking/assets/46161259/ad308550-1cfb-4bca-982d-deab333ba95a)
+
+17- When your browser sends the HTTP GET message for the second time, what new field is included in the HTTP GET message?
+
+    New Field- Authorization
+
+![image](https://github.com/KVNuhman/networking/assets/46161259/25a15916-11a9-4665-bc0d-fadb84f1ebf7)
+
 
 
 
