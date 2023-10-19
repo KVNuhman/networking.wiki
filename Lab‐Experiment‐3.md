@@ -50,6 +50,18 @@ Yes, the information is "19 Oct 2023 05:59:02 GMT\r\n"
 
 ![image](https://github.com/KVNuhman/networking/assets/46161259/c036830c-9738-4b66-bedd-b6d35e0a9c6a)
 
+11- What is the HTTP status code and phrase returned from the server in response to this second HTTP GET? Did the server explicitly return the file’s contents? Explain.
+
+Status Code- 304
+Response Phrase- Not Modified
+The server didn't return any file's contents since the browser loaded it from cache.
+
+![image](https://github.com/KVNuhman/networking/assets/46161259/b67891dd-aed7-4244-8c19-efae5423e6b5)
+
+12- How many HTTP GET request messages did your browser send? Which packet number in the trace contains the GET message for the Bill or Rights?
+
+No. of HTTP GET requests- 1 Packet No.1499 contains GET message for Bill.
+
 
 
 
