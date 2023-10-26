@@ -67,6 +67,17 @@ After running the code again, the ping does not receive a valid ICMP reply, and 
 
 ## Task 3: Send the IP Packet to VPN Server Through a Tunnel
 
+![image](https://github.com/KVNuhman/networking/assets/46161259/28f5ef9e-5d11-48e9-a255-c37a47540061)
+
+We try to ping 192.168.60.0/24 from the Host U, but as the above screenshot shows, we do not see anything printed in the terminal.
+
+This is expected, as we have not yet added the route information for the tunnel that was created.
+
+![image](https://github.com/KVNuhman/networking/assets/46161259/fc4f0b59-ab4e-4809-81ab-db021d2b8bf2)
+
+
+
+
 
 ## Task 4: Set Up the VPN Server
 ## Task 5: Handling Traffic in Both Directions
