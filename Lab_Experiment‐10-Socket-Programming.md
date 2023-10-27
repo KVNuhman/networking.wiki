@@ -63,7 +63,7 @@ client_socket.close()
 
 ![image](https://github.com/KVNuhman/networking/assets/46161259/4f7ff96e-e4f0-4f34-8f4e-8da38c077598)
 
-TASK 2 : Socket program for the communication between single client and single sever with rsa encryption (one way)
+## TASK 2 : Socket program for the communication between single client and single sever with rsa encryption (one way)
 
 ```
 rsaserver.py
@@ -164,7 +164,7 @@ client_socket.close()
 
 ![image](https://github.com/KVNuhman/networking/assets/46161259/9fe88eea-4533-4cbb-ab14-62fe6c14b6c3)
 
-TASK 3: Socket program to implement to way communication between the client and sever with encryption
+## TASK 3: Socket program to implement to way communication between the client and sever with encryption
 
 ```
 2wayrsaserver.py
@@ -370,7 +370,7 @@ client_socket.close()
 
 ![image](https://github.com/KVNuhman/networking/assets/46161259/b0749fee-6e0c-4e93-8ef8-e799bb4c647b)
 
-Task 4: To implement the concept that show in the figure given below using socket programming and creating a chat room for client1 and client2 where server is the key distributer
+## Task 4: To implement the concept that show in the figure given below using socket programming and creating a chat room for client1 and client2 where server is the key distributer
 
 ```
 admin.py
