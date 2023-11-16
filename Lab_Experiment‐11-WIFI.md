@@ -119,7 +119,7 @@ The main difference between WPA2-Personal and WPA2-Enterprise is the credentials
 
 ![image](https://github.com/KVNuhman/networking/assets/46161259/97cdebef-f38d-4bba-b001-097d6c0c7179)
 
-### Perform wardriving using Wigile (Mobile application) and record your observations on various technical and sensitive details related to Wi-Fi which are available public.
+# Perform wardriving using Wigile (Mobile application) and record your observations on various technical and sensitive details related to Wi-Fi which are available public.
 
 [WigleWifi.csv](https://github.com/KVNuhman/networking/files/13380289/3.WigleWifi_20231116102324.csv)
 
